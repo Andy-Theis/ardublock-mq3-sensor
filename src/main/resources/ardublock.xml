@@ -1,0 +1,26 @@
+<BlockGenus name="readMQ3"
+           kind="data"
+           color="200 120 0"
+           initlabel="bg.readMQ3"
+           editable-label="no"
+           is-label-value="no">
+
+  <BlockConnectors>
+
+    <BlockConnector connector-type="number"
+                    connector-kind="socket"
+                    label="bc.pin">
+      <DefaultArg genus-name="number" label="A0"/>
+    </BlockConnector>
+
+    <BlockConnector connector-type="number"
+                    connector-kind="plug"/>
+
+  </BlockConnectors>
+</BlockGenus>
+
+<BlockDrawer name="bd.sensors"
+             button-color="200 120 0"
+             type="factory">
+  <BlockGenusMember>readMQ3</BlockGenusMember>
+</BlockDrawer>
